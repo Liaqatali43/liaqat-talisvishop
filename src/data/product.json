@@ -1,0 +1,172 @@
+[{
+    "name":"lenovo laptop",
+    "id":"1",
+    "color":"black",
+    "category":"laptop",
+    "image":"https://guide-images.cdn.ifixit.com/igi/GjHNUyfWvuFCF2pK.standard",
+    "price":"500"
+  },
+
+   {
+    "name":"hp laptop",
+    "id":"2",
+    "color":"black",
+    "category":"laptop",
+    "image":"https://5.imimg.com/data5/KD/VJ/MY-44805279/4-500x500.jpg",
+    "price":"699"
+  },
+
+   {
+    "name":"dell laptop",
+    "id":"3",
+    "color":"black",
+    "category":"laptop",
+    "image":"https://wise-tech.com.pk/dell-latitude-7400-open-box-i5-8th-gen16-gb-ram-512-gb-ssd-14-fhd-touch-screen/?srsltid=AfmBOopBeZNYyghcKh5UwdEr0ajBkoTncAXisjlzPs8_8ZbUYyv7Eagf",
+    "price":"565"
+  },
+
+   {
+    "name":"dell laptop",
+    "id":"4",
+    "color":"white",
+    "category":"laptop",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb-sRX62Xl-TLZfBOQJszAGxQENZpLVGpikw&s",
+    "price":"665"
+  } ,
+
+   {
+    "name":"hp laptop",
+    "id":"5",
+    "color":"white",
+    "category":"laptop",
+    "image":"https://coretekcomputers.com/cdn/shop/products/HP_Chromebook_14_WHITE_6_1024x1024.jpg?v=1569190254",
+    "price":"456"
+  },
+
+   {
+    "name":"lenovo laptop",
+    "id":"6",
+    "color":"white",
+    "category":"laptop",
+    "image":"https://microless.com/cdn/products/1b536bf71a6f778ca859c328244c9744-hi.jpg",
+    "price":"456"
+  },
+    {
+      "name":"samsung mobile",
+      "id":"7",
+      "color":"white",
+      "category":"mobile",
+      "image":"https://discountstore.pk/cdn/shop/files/61bXUCHBw_L._AC_SL1500.webp?v=1731330266",
+      "price":"340"
+    },
+     {
+      "name":"iphone mobile",
+      "id":"8",
+      "color":"white",
+      "category":"mobile",
+      "image":"https://eezepc.com/wp-content/uploads/2024/09/Apple-iPhone-16-Pro-White-Titanium.webp",
+      "price":"340"
+    },
+
+       {
+      "name":"itel mobile",
+      "id":"10",
+      "color":"white",
+      "category":"mobile",
+      "image":"https://i.ytimg.com/vi/CFVjhxdLq_Y/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGH8gOiggMA8=&rs=AOn4CLBulALg3MocDn9omHBc_UVTR3ta6Q",
+      "price":"340"
+    },
+
+      {
+      "name":"itel mobile",
+      "id":"11",
+      "color":"black",
+      "category":"mobile",
+      "image":"https://tv-it.com/storage/shada/mobiles/itel-s23-black-p4.webp",
+      "price":"340"
+    },
+
+     {
+      "name":"iphone mobile",
+      "id":"12",
+      "color":"black",
+      "category":"mobile",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTTGSCNsXmKEj1IUP6tERuBDeLA42E43K6vA&s",
+      "price":"340"
+    },
+
+      {
+      "name":"samsung mobile",
+      "id":"13",
+      "color":"black",
+      "category":"mobile",
+      "image":"https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/04/img_2466.jpg?q=49&fit=crop&w=825&dpr=2",
+      "price":"340"
+    },
+  
+
+     {
+      "name":"nokia phone",
+      "id":"14",
+      "color":"black",
+      "category":"keypad phone",
+      "image":"https://img.drz.lazcdn.com/g/kf/S2fe94d6d5f7e49a48e89a33061801cbfq.jpg_720x720q80.jpg",
+      "price":"340"
+    },
+
+       {
+      "name":"VGO TEL phone",
+      "id":"15",
+      "color":"black",
+      "category":"keypad phone",
+      "image":"https://salmanelectronics.com/wp-content/uploads/2023/03/Black-Red-Front-jpg.webp",
+      "price":"340"
+    },
+
+      {
+      "name":"G'FIVE phone",
+      "id":"16",
+      "color":"black",
+      "category":"keypad phone",
+      "image":"https://www.pakmobizone.pk/wp-content/uploads/2024/01/Gfive-G-7610-Black-1.jpg",
+      "price":"340"
+    },
+
+     {
+      "name":"nokia phone",
+      "id":"17",
+      "color":"white",
+      "category":"keypad phone",
+      "image":"https://www.auditech.com.au/content/images/thumbs/0006060_nokia-8000-4g-dual-sim-4g3g-keypad-senior-phone-4g512m-white_600.jpeg",
+      "price":"340"
+    },
+
+      {
+      "name":"itel phone",
+      "id":"18",
+      "color":"white",
+      "category":"keypad phone",
+      "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICkMWU96CaWaeGuCso07PpBIeZW3NnJImiA&s",
+      "price":"340"
+    },
+
+     {
+      "name":"VGO TEL phone",
+      "id":"19",
+      "color":"white",
+      "category":"keypad phone",
+      "image":"https://media.naheed.pk/catalog/product/cache/2f2d0cb0c5f92580479e8350be94f387/1/2/1299429-1.jpg",
+      "price":"340"
+    },
+    
+     {
+      "name":"G'FIVE phone",
+      "id":"20",
+      "color":"white",
+      "category":"keypad phone",
+      "image":"https://m.media-amazon.com/images/I/61ZVLqhCvAL._AC_UF1000,1000_QL80_.jpg",
+      "price":"340"
+    }
+  
+  
+]

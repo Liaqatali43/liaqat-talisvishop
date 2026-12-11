@@ -1,0 +1,224 @@
+
+  [
+    {
+      "id": 1,
+      "name": "iPhone 14 Pro",
+      "category": "smartphone",
+      "price": 999,
+      "rating": 4.8,
+      "featured":"false",
+      "interest": 95,
+      "image": "https://images.unsplash.com/photo-1663499482523-1f7f8e6c1c9d",
+      "facts": "Apple smartphone with A16 Bionic chip and advanced camera system."
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S23",
+      "category": "smartphone",
+      "price": 899,
+      "rating": 4.7,
+      "featured":"true",
+      "interest": 92,
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+      "facts": "High performance Android phone with powerful Snapdragon processor."
+    },
+    {
+      "id": 3,
+      "name": "MacBook Air M2",
+      "category": "laptop",
+      "price": 1199,
+      "rating": 4.9,
+      "featured":"false",
+      "interest": 96,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "facts": "Lightweight Apple laptop powered by the M2 chip."
+    },
+    {
+      "id": 4,
+      "name": "Dell XPS 13",
+      "category": "laptop",
+      "price": 1099,
+      "rating": 4.6,
+      "featured":"false",
+      "interest": 88,
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+      "facts": "Premium ultrabook with InfinityEdge display."
+    },
+    {
+      "id": 5,
+      "name": "Sony WH-1000XM5",
+      "category": "headphones",
+      "price": 399,
+      "rating": 4.8,
+      "featured":"false",
+      "interest": 90,
+      "image": "https://images.unsplash.com/photo-1580894908361-967195033215",
+      "facts": "Industry leading noise cancelling wireless headphones."
+    },
+    {
+      "id": 6,
+      "name": "AirPods Pro",
+      "category": "earbuds",
+      "price": 249,
+      "rating": 4.7,
+      "featured":"false",
+      "interest": 89,
+      "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434",
+      "facts": "Apple wireless earbuds with active noise cancellation."
+    },
+    {
+      "id": 7,
+      "name": "Samsung Galaxy Buds 2",
+      "category": "earbuds",
+      "price": 149,
+      "rating": 4.5,
+      "featured":"false",
+      "interest": 80,
+      "image": "https://images.unsplash.com/photo-1605464315542-bda3e2f4e605",
+      "facts": "Compact earbuds with clear sound and strong bass."
+    },
+    {
+      "id": 8,
+      "name": "Apple Watch Series 8",
+      "category": "smartwatch",
+      "price": 399,
+      "rating": 4.7,
+      "featured":"false",
+      "interest": 87,
+      "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b",
+      "facts": "Advanced health tracking smartwatch by Apple."
+    },
+    {
+      "id": 9,
+      "name": "Samsung Galaxy Watch 6",
+      "category": "smartwatch",
+      "price": 349,
+      "rating": 4.6,
+      "featured":"true",
+      "interest": 84,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+      "facts": "Android compatible smartwatch with fitness tracking."
+    },
+    {
+      "id": 10,
+      "name": "iPad Air",
+      "category": "tablet",
+      "price": 599,
+      "rating": 4.7,
+      "interest": 85,
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0",
+      "facts": "Lightweight tablet with powerful Apple processor."
+    },
+    {
+      "id": 11,
+      "name": "Lenovo Tab P11",
+      "category": "tablet",
+      "price": 299,
+      "rating": 4.4,
+      "featured":"false",
+      "interest": 70,
+      "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9",
+      "facts": "Affordable Android tablet with large display."
+    },
+    {
+      "id": 12,
+      "name": "Logitech MX Master 3",
+      "category": "accessories",
+      "price": 99,
+      "rating": 4.8,
+      "featured":"false",
+      "interest": 82,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+      "facts": "Professional wireless mouse for productivity."
+    },
+    {
+      "id": 13,
+      "name": "Razer BlackWidow Keyboard",
+      "category": "accessories",
+      "price": 129,
+      "rating": 4.6,
+      "featured":"true",
+      "interest": 79,
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "facts": "Mechanical keyboard popular among gamers."
+    },
+    {
+      "id": 14,
+      "name": "Asus ROG Gaming Laptop",
+      "category": "laptop",
+      "price": 1599,
+      "rating": 4.7,
+      "featured":"false",
+      "interest": 91,
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302",
+      "facts": "High performance gaming laptop with RTX graphics."
+    },
+    {
+      "id": 15,
+      "name": "Google Pixel 7",
+      "category": "smartphone",
+      "price": 799,
+      "rating": 4.6,
+      "featured":"false",
+      "interest": 86,
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97",
+      "facts": "Google phone known for excellent camera quality."
+    },
+    {
+      "id": 16,
+      "name": "OnePlus 11",
+      "category": "smartphone",
+      "price": 749,
+      "rating": 4.5,
+      "featured":"false",
+      "interest": 83,
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab",
+      "facts": "Fast Android smartphone with smooth performance."
+    },
+    {
+      "id": 17,
+      "name": "JBL Flip 6 Speaker",
+      "category": "speaker",
+      "price": 129,
+      "rating": 4.6,
+      "featured":"false",
+      "interest": 78,
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231658",
+      "facts": "Portable Bluetooth speaker with strong bass."
+    },
+    {
+      "id": 18,
+      "name": "Canon EOS M50 Camera",
+      "category": "camera",
+      "price": 699,
+      "rating": 4.7,
+      "featured":"false",
+      "interest": 81,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+      "facts": "Mirrorless camera ideal for vloggers."
+    },
+    {
+      "id": 19,
+      "name": "PlayStation 5",
+      "category": "gaming",
+      "price": 499,
+      "rating": 4.9,
+      "featured":"false",
+      "interest": 97,
+      "image": "https://images.unsplash.com/photo-1606813902913-5a5f6a38d3d2",
+      "facts": "Next generation gaming console by Sony."
+    },
+    {
+      "id": 20,
+      "name": "Xbox Series X",
+      "category": "gaming",
+      "price": 499,
+      "rating": 4.8,
+      "featured":"false",
+      "interest": 94,
+      "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d",
+      "facts": "Powerful gaming console with 4K gaming support."
+    }
+  ]
+
+
